@@ -25,14 +25,13 @@ A daily no-refill match-3 for Reddit. Match animals to charge them, pounce on pr
 - **First visit:** a guided practice board starts by itself (a hand shows each move). There are six practice boards; **?** → "Try a practice board" plays the next one. The daily clock is kept by the server, so practising in the middle of a ranked board doesn't pause it (the help card says so).
 - **Create a post:** open the subreddit's "…" menu and choose **[Food Chain] New daily post**. Installing the app also creates the first post. After that, a new post appears every day at 00:05 UTC.
 
-## Upload and submit
+## Run it yourself
 
-Don't publish the app during the hackathon. Reddit asks entrants to upload and playtest only.
-
-1. `npm test` runs type checks, lint, unit tests and the build. All of them must pass.
-2. `npm run upload` builds and uploads a private version (no review request).
-3. `npx devvit install yoursub` puts that version on your test subreddit.
-4. For the hackathon entry, link to a public demo post on your test subreddit (fewer than 200 members). Also link to the app listing at developers.reddit.com.
+1. `npm install`
+2. `npm test` runs type checks, lint, unit tests and the build.
+3. `npm run upload` builds the app and uploads a private version to Reddit.
+4. `npx devvit install <your-subreddit>` installs it on a subreddit you moderate.
+5. `npm run playtest` runs it live on that subreddit while you edit.
 
 ## Boards
 
